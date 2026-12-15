@@ -2,6 +2,8 @@
 
 # 👋 Hi, I'm Kamanzi Tony
 
+<img src="./assets/profile-demo.gif" alt="Kamanzi Tony" width="700" />
+
 ### Full-Stack Developer • Web & Mobile Developer
 
 <p>
