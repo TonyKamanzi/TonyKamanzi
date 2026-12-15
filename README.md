@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Kamanzi Tony
+<img src="./assets/starfield-banner.svg" alt="Kamanzi Tony" width="100%" />
 
 <img src="./assets/profile-demo.gif" alt="Kamanzi Tony" width="100%" />
 
